@@ -1,2 +1,20 @@
-[tool.vercel]
-entrypoint = "backend.main:app"
+[project]
+name = "studyai"
+version = "0.1.0"
+requires -python = ">=3.9"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "sqlalchemy",
+    "passlib[bcrypt]",
+    "python -jose[cryptography]",
+    "python-multipart",
+    "google-generativeai",
+    "fpdf2",
+    "psycopg2-binary",
+    "pydantic"
+    ]
+
+    [tool.vercel]
+    entrypoint = "backend.main:app"
+    
