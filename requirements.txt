@@ -6,5 +6,5 @@ python-jose[cryptography]
 python-multipart
 google-generativeai
 fpdf2
-psycopg2-binary
+psycopg[binary]
 pydantic
