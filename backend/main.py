@@ -117,9 +117,9 @@ def gerar_pdf_relatorio(quiz: dict):
     )
 
 # ===== SERVIR O FRONTEND POR ÚLTIMO =====
-FRONTEND_DIR = os.path.join(BACKEND_DIR, "frontend")
-app.mount("/", StaticFiles(directory=FRONTEND_DIR, html=True), name="frontend")
-
+FRONTEND_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "frontend")
+if os.path.exists(FRONTEND_DIR):
+    app.mount("/", StaticFiles(directory=FRONTEND_DIR, html=True), name="frontend")
 
       
   
